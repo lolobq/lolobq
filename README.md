@@ -17,7 +17,7 @@ By day, creating financial software to serve 7M clients; by night, building an a
 
 ## Start Here
 
-- 🗿 [**My-Website**](https://github.com/lolobq/My-Website) - my portfolio: a pixel-art Renaissance garden where I carve a statue of myself as you scroll
+- 🗿 [**My-Website**](http://lolobq.github.io/My-Website/) - my portfolio: a pixel-art Renaissance garden where I carve a statue of myself as you scroll
 <!-- [Add your weekend project here: - emoji **Name** - one line on what it does (repo link)] -->
 
 ## Current Projects
