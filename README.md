@@ -20,7 +20,7 @@ By day, creating financial software to serve 7M clients; by night, building an a
 - 🗿 [**My-Website**](http://lolobq.github.io/My-Website/) - my portfolio: a pixel-art Renaissance garden where I carve a statue of myself as you scroll
 <!-- [Add your weekend project here: - emoji **Name** - one line on what it does (repo link)] -->
 
-## Current Projects
+## Projects
 
 **Building**
 - 🎙️ **Stealth AI startup** (co-founder) - real-time AI that gives people reps at difficult conversations. Demo after beta.
