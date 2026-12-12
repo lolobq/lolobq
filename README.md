@@ -1,8 +1,6 @@
-<!-- Draft for the lolobq/lolobq profile repo. Anything in [brackets] is for Lauren to fill in or delete before publishing. -->
-
 # Hi, I'm Lauren 👋
 
-📍 Charlotte, NC | 🛠️ Engineer & Entrepreneur | 🗿 Currently Using Tech to Become More Analog
+📍 Charlotte, NC | 🛠️ Engineer & Entrepreneur | 🎥 Creator (20k+) & Speaker
 
 By day, creating financial software to serve 7M clients; by night, building an app to make the world analog again.
 
@@ -19,7 +17,7 @@ By day, creating financial software to serve 7M clients; by night, building an a
 
 ## Start Here
 
-- 🗿 [**My-Website**](https://github.com/lolobq/My-Website) - my portfolio: a pixel-art Renaissance garden where I carve a statue of myself as you scroll ([live site]([SITE URL, live tonight]))
+- 🗿 [**My-Website**](https://github.com/lolobq/My-Website) - my portfolio: a pixel-art Renaissance garden where I carve a statue of myself as you scroll
 <!-- [Add your weekend project here: - emoji **Name** - one line on what it does (repo link)] -->
 
 ## Current Projects
@@ -33,7 +31,7 @@ By day, creating financial software to serve 7M clients; by night, building an a
 
 ## GitHub Activity
 
-![Lauren's GitHub contribution graph](https://ghchart.rshah.org/lolobq)
+![Lauren's GitHub contribution graph](https://gitlyy.vercel.app/api/contribution?username=lolobq&hide_border=true)
 
 <!-- Optional extra stats card:
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=lolobq&show_icons=true&hide_border=true)
@@ -53,10 +51,10 @@ By day, creating financial software to serve 7M clients; by night, building an a
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/Website-8B5E3C)]([SITE URL])
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lauren-bourque/)
 [![Coffee chat](https://img.shields.io/badge/Grab_coffee-6F4E37?logo=googlecalendar&logoColor=white)](https://calendar.app.google/X2TgfwioqwVjECZS6)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lolobq47@gmail.com)
+<!-- When the site is live: [![Website](https://img.shields.io/badge/Website-8B5E3C)](SITE_URL) -->
 <!-- After the rebrand: [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@lauren_bourque) -->
 
 ## Publications
@@ -91,5 +89,12 @@ By day, creating financial software to serve 7M clients; by night, building an a
 
 - Went from crutches to a bodybuilding stage in under a year (huge gymrat)
 - Throw discs professionally when I'm not shipping code
-- Currently reading *Crucial Conversations* [swap for whatever you're reading]
-- [Coffee order / favorite course / one more fun fact]
+- On a mission to try every coffee shop in Charlotte
+- Ran a successful Patriots fan page in high school
+- Flew my boss's plane when I was 18 (still don't know how he let me get away with that)
+
+## 📚 Currently Reading
+
+<!-- GOODREADS-LIST:START -->
+- *Crucial Conversations* by Patterson, Grenny, McMillan & Switzler
+<!-- GOODREADS-LIST:END -->
