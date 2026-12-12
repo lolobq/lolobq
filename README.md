@@ -96,5 +96,5 @@ By day, creating financial software to serve 7M clients; by night, building an a
 ## 📚 Currently Reading
 
 <!-- GOODREADS-LIST:START -->
-- *Crucial Conversations* by Patterson, Grenny, McMillan & Switzler
+- *Meditations* by Marcus Aurelius
 <!-- GOODREADS-LIST:END -->
